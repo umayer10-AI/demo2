@@ -25,13 +25,13 @@ const A2 = () => {
                 // c.map(v => <A3 key={v.id} {...v}></A3>)
                 c.map(v => {
                     return (
-                    <div>
-                        <h1>{v.author}</h1>
-                        <h1>{v.height}</h1>
-                        <img src={v.download_url} alt="" />
-                        <h1>{v.width}</h1>
-                    </div>
-                )
+                        <div>
+                            <h1>{v.author}</h1>
+                            <h1>{v.height}</h1>
+                            <img src={v.download_url} alt="" />
+                            <h1>{v.width}</h1>
+                        </div>
+                    )
                 })
             }
         </div>
